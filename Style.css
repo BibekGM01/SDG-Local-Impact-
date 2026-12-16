@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f6f9fb;
+  --surface: #ffffff;
+  --text: #1b2733;
+  --muted: #4a5b6b;
+  --primary: #169258;
+  --secondary: #1acb78;
+  --primary-text: #ffffff;
+  --accent: #d7fde3;
+  --border: #c9d6e0;
+  --danger: #b3261e;
+  --ok: #1d6b3a;
+  --warn: #8a5a00;
+  --fav: #b8860b;
+  --radius: 10px;
+  --main-font: 'Segoe UI', sans-serif;
+}
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.brand {font-family: 'Segoe UI', sans-serif; font-weight: 700; color:var(--primary); text-decoration: none; font-size: 1.1rem; }
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a { text-decoration: none;
+  font-family: 'Segoe UI', sans-serif;
+   padding: 0.4rem 0;
+    font-weight: bold;
+    display: inline-block;
+  color:var(--primary); }
+
+  .nav-links a:hover{
+    color:var(--secondary);
+    transition: 0.3s;
+    cursor: pointer;
+  }
+.Hero{
+min-height: 100vh;
+width: 100%;
+margin-left: 0;
+  font-family: var(--main-font);
+  background-image: linear-gradient( rgba(0, 0, 0, 0.1)),url(https://www.undp.org/sites/g/files/zskgke326/files/styles/image_with_credit_caption_wide_large_1920_x897_/public/2026-01/undp_garbage_bardiya-06452.jpg?itok=5I9WWAQJ);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--accent);
+}
+.Hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.Hero p {
+     font-size: 18px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+.Hero-content {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 40px;
+    border-radius: 10px;
+}
