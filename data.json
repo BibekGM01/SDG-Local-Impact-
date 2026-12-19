@@ -1,33 +1,33 @@
 [
   {
-    "id": 1,"name": "Ramesh Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 1,"name": "Ramesh Karki","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 4,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-16"
   },  {
-    "id": 2,"name": "Ramesh Burtel","area": "Shanti Tole","wasteType": "Organic","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 2,"name": "Shyam Pun","area": "Shanti Tole","wasteType": "Organic","collectionFrequency": 2,"disposalMethod": "Composting","lastChecked": "2026-12-16"
   },  {
-    "id": 3,"name": "Chandra Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 3,"name": "Pravesh Joshi","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 4,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-16"
   },  {
-    "id": 4,"name": "Hari Burtel","area": "Shanti Tole","wasteType": "Organic","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 4,"name": "Sita KC","area": "Shanti Tole","wasteType": "Organic","collectionFrequency": 4,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-16"
   },  {
-    "id": 5,"name": "Ram Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 5,"name": "Roshni Thapa Magar","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 4,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-16"
   },  {
-    "id": 1,"name": "Ramesh Burtel","area": "Shanti Tole","wasteType": "Commercial","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 6,"name": "Nashiba Pun","area": "Shanti Tole","wasteType": "Organic ","collectionFrequency": 3,"disposalMethod": "Composting ","lastChecked": "2026-12-17"
   },  {
-    "id": 1,"name": "Sita Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 7,"name": "Jaya Chhantyal","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 4,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-17"
   },  {
-    "id": 1,"name": "Rita Burtel","area": "Shanti Tole","wasteType": "Commercial","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 8,"name": "Rita Burtel","area": "Shuvam Tole","wasteType": "Commercial","collectionFrequency": 3,"disposalMethod": "Recycling","lastChecked": "2026-12-17"
   },  {
-    "id": 1,"name": "Ramesh Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 9,"name": "Ruksan Shrestha","area": "Shuvam Tole","wasteType": "HouseHold","collectionFrequency": 4,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-18"
   },  {
-    "id": 1,"name": "Ramesh Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 10,"name": "Aaryash KC","area": "Shuvam Tole","wasteType": "HouseHold","collectionFrequency": 2,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-18"
   },  {
-    "id": 1,"name": "Ramesh Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 11,"name": "Krisam Maharjan","area": "Shuvam Tole","wasteType": "HouseHold","collectionFrequency": 3,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-18"
   },  {
-    "id": 1,"name": "Ramesh Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 12,"name": "Biplove Adhikari","area": "Shuvam Tole","wasteType": "HouseHold","collectionFrequency": 4,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-19"
   },  {
-    "id": 1,"name": "Ramesh Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 13,"name": "Sadhana Tamang","area": "Shuvam Tole","wasteType": "HouseHold","collectionFrequency": 4,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-19"
   },  {
-    "id": 1,"name": "Ramesh Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 14,"name": "Amit Gole","area": "Shuvam Tole","wasteType": "HouseHold","collectionFrequency": 3,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-19"
   },  {
-    "id": 1,"name": "Ramesh Burtel","area": "Shanti Tole","wasteType": "HouseHold","collectionFrequency": 0,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-15"
+    "id": 15,"name": "Samrat Shretha","area": "Shuvam Tole","wasteType": "HouseHold","collectionFrequency": 4,"disposalMethod": "Municipal Collection","lastChecked": "2026-12-19"
   }
 ]
