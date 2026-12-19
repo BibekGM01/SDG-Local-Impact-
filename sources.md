@@ -1,5 +1,3 @@
-All records were collected with the questionnaire in [`data-collection/questionnaire.md`](data-collection/questionnaire.md).
-The full field log is in [`data-collection/field-log.csv`](data-collection/field-log.csv). 
 No private phone numbers are recorded.
 
 | id | Area | How | Who was asked | Date |
