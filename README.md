@@ -41,9 +41,9 @@ Project Structure
 
 index.html – Main website structure.
 
-Style.css – Website styling and responsive layouts.
+style.css – Website styling and responsive layouts.
 
-Script.js – JavaScript functionality.
+script.js – JavaScript functionality.
 
 data.json – Collected waste management records.
 

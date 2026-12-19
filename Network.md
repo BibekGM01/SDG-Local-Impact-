@@ -70,5 +70,5 @@ Four IPv4 and four IPv6 addresses: these are GitHub Pages servers, shared by eve
 2. It opens a TCP connection to that IP on port 443 and does the TLS handshake (certificate for `*.github.io`).
 3. It sends `GET /SDG-Local-Impact-/`. The CDN returns `200` with the HTML.
 4. While parsing the HTML it requests `style.css`,  and `script.js`.
-5. `script.js` runs `fetch("data.json")`, gets `200` and JSON, and builds the cards, summary and chart in the DOM.
+5. `script.js` runs `fetch("data.json")`, gets `200` and JSON, and builds the record cards and summary  in the DOM.
 6. The page is painted; later clicks and typing only change the DOM, with no new requests.
