@@ -17,8 +17,8 @@
       <a class="brand" href="#top">♻️ Waste Management</a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#Findings">Findings</a></li>
-        <li><a href="#Survey">Survey </a></li>
+        <li><a href="#findings">Findings</a></li>
+        <li><a href="#survey">Survey </a></li>
         
       </ul>
     </nav>
@@ -27,11 +27,10 @@
     <main>
         <section class="Hero">
             <div class="Hero-content">
-                <h1>How is waste collected?</h1>
-                <p>Dump Truck comes only One or Two days per 2 week.<br> This page lists every way of waste collection done in the ward, so you can know how waste is managed.</p>
+                <h1>Building a Cleaner Ward, Together.</h1>
+                <p> Discover how waste is collected and managed in your community.</p>
             </div>
         </section>
-    </section>
    <section class="section about" id="about">
   <div>
     <span class="eyebrow">SDG 11 • Sustainable Development</span>
@@ -57,7 +56,7 @@
 
   <div class="stats">
     <article class="stat-card">
-      <h3 id="total-records">15+</h3>
+      <h3 id="total-records">0</h3>
       <p>Records Collected</p>
     </article>
     <article class="stat-card">
@@ -91,11 +90,83 @@
   <h2>Explore the Survey Records</h2>
   <p>Search and explore the information collected from our community.</p>
 
-  <div class="survey-panel">
-    <div id="records">
-      <p>Survey records will appear here.</p>
-    </div>
+
+<div class="survey-panel">
+
+  <div class="survey-controls">
+    <input type="search" id="search" placeholder="Search records...">
+
+    <select id="category">
+      <option value="all">All Categories</option>
+    </select>
+
+    <select id="sort">
+      <option value="default">Default Order</option>
+      <option value="low">Collection: Low to High</option>
+      <option value="high">Collection: High to Low</option>
+    </select>
   </div>
+
+  <div class="summary">
+    <p>Showing <strong id="visible-records">0</strong> records</p>
+    <p>Average collection frequency:
+      <strong id="average-frequency">0</strong> times/week
+    </p>
+  </div>
+
+  <div id="records">
+    <p>Loading survey records...</p>
+  </div>
+</div>
+</section>
+<section class="section" id="report">
+  <span class="eyebrow">COMMUNITY PARTICIPATION</span>
+  <h2>Report a Waste Collection Issue</h2>
+  <p>Help us understand waste-management problems in your area.</p>
+
+<form id="report-form" class="report-form">
+
+  <div class="form-group">
+    <label for="report-name">Your Name *</label>
+    <input type="text" id="report-name" required>
+  </div>
+
+  <div class="form-group">
+    <label for="report-area">Your Area *</label>
+    <input type="text" id="report-area" required>
+  </div>
+
+  <div class="form-group">
+    <label for="report-type">Issue Category *</label>
+    <select id="report-type" required>
+      <option value="">Choose a category</option>
+      <option value="Missed Collection">Missed Collection</option>
+      <option value="Irregular Collection">Irregular Collection</option>
+      <option value="Overflowing Waste">Overflowing Waste</option>
+      <option value="Other">Other</option>
+    </select>
+  </div>
+  <div class="form-group">
+  <label for="report-frequency">Collection per Month *</label>
+  <input
+    type="number"
+    id="report-frequency"
+    min="0"
+    step="1"
+    placeholder="e.g. 4"
+    required
+  >
+</div>
+
+<div class="form-group">
+  <label for="report-date">Date of Report *</label>
+  <input type="date" id="report-date" required>
+</div>
+<div class="form-actions">
+  <button type="submit">Submit Report</button>
+  <p id="form-message" role="status"></p>
+</div>
+</form>
 </section>
   </main>
 
@@ -103,4 +174,5 @@
     <p>SDG 11 | Sustainable Cities and Communities</p>
   </footer>
 </body>
+<script src="Script.js" defer></script>
 </html>
